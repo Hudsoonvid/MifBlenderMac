@@ -16,7 +16,7 @@
   <a href="https://github.com/mifsopo1/MifBlender/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/mifsopo1/MifBlender?style=flat-square&labelColor=1a1038&color=7C4DEB"></a>
   <a href="https://glama.ai/mcp/servers/mifsopo1/MifBlender"><img alt="MifBlender MCP server on Glama" src="https://glama.ai/mcp/servers/mifsopo1/MifBlender/badges/score.svg"></a>
   <a href="https://mcpservers.org/servers/mifsopo1/mifblender"><img alt="Listed on mcpservers.org" src="https://mcpservers.org/badge.svg"></a>
-  <a href="https://mcprush.com/to/mifblender-mcp?ref=badge"><img alt="MifBlender on mcprush" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fmcprush.com%2Fbadge%2Fmifblender-mcp%2Fshields.json&style=flat-square&labelColor=1a1038&color=7C4DEB"></a>
+  <a href="https://mcprush.com/mifsopo1/mifblender-mcp"><img alt="Listed on mcprush" src="https://img.shields.io/badge/mcprush-listed-7C4DEB?style=flat-square&labelColor=1a1038"></a>
 </p>
 
 <p align="center">
