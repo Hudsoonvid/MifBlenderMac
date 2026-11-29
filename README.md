@@ -17,6 +17,7 @@
   <a href="https://glama.ai/mcp/servers/mifsopo1/MifBlender"><img alt="MifBlender MCP server on Glama" src="https://glama.ai/mcp/servers/mifsopo1/MifBlender/badges/score.svg"></a>
   <a href="https://mcpservers.org/servers/mifsopo1/mifblender"><img alt="Listed on mcpservers.org" src="https://mcpservers.org/badge.svg"></a>
   <a href="https://mcprush.com/mifsopo1/mifblender-mcp"><img alt="Listed on mcprush" src="https://img.shields.io/badge/mcprush-listed-7C4DEB?style=flat-square&labelColor=1a1038"></a>
+  <a href="https://lobehub.com/mcp/mifsopo1-mifblender"><img alt="LobeHub: A Premium" src="https://img.shields.io/badge/LobeHub-A%20Premium-7C4DEB?style=flat-square&labelColor=1a1038"></a>
 </p>
 
 <p align="center">
