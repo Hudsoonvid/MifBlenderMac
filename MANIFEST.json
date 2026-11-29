@@ -11,7 +11,7 @@
   ".github/workflows/publish.yml": "29ef4ce1c4f75af16eace47aa33e3d7f1dac5936337d91f88c7a01fe1c470232",
   "CONTRIBUTING.md": "11f337ae7d48628c99ad069834706b2557e805902aacc763866a70bb4d5d738e",
   "LICENSE.txt": "1bf348aaafafd7e171a75a029321d883d3148b1bba4a34620e8c98a578469ad9",
-  "README.md": "24ec1a8217f24b562c24217ab89020274b971d18db605a80948515b500ccc5ee",
+  "README.md": "2667c16128663a43392007e3f603567f2d77f8c5f2374548ec5dd39dc2ff4f0c",
   "RELEASE_NOTES.md": "3c52b9ca7f773adf01b4f7f7e2109d6ad011f9445e8d78864f0dd4357c2a3857",
   "assets/LICENSE": "5b0ecb06eec83c11ee6d1063cb5c3a484defe7aac05bc7ee874df502e75d9c1a",
   "assets/crab_clay.jpg": "381d35b4af119a8545fad896fe8576c34ff86b0cc267bbfe7bdb38fe6cb95e25",
@@ -207,12 +207,12 @@
   "src/mifblender_mcp/mcp-server/packs.json": "9e68d2aadc47cd26ebaf09f949f751f3c4635ff506c4100754f43d3e261ec58c",
   "src/mifblender_mcp/mcp-server/requirements.txt": "80585fdb037765eb128beaf198e4dd679ef042e1575824404d42fb3fa92fcef2",
   "src/mifblender_mcp/mcp-server/roadmap.json": "393e20094853c0115146f8b744669a1e770c1111a318bf7933f9cf4af1a996ee",
-  "src/mifblender_mcp/mcp-server/server.py": "44e5c12008cb4bb2154e8098e25bf4f6432f800ce07bd824ccb5ffe29c224418",
+  "src/mifblender_mcp/mcp-server/server.py": "d2dbb273c46f3e47c728bb107cde39951c498ce6c427fca26dab0eb89c780044",
   "src/mifblender_mcp/mcp-server/templates.json": "6f07bd125c6334beb8fe2c69cd382218ee6c0626791fcf9a70f1b65e124287cd",
   "src/mifblender_mcp/mcp-server/tool_access.json": "ed367691643dc024447e8c24b08d67c38795dd43db2be89904af0efe347a7a39",
   "src/mifblender_mcp/mcp-server/tool_help.json": "1c6b3d216000d830bc8a389975e6f09f0cd77ae41bb1f808b955c4ff0b9ea05d",
   "src/mifblender_mcp/mcp-server/unity_backend.py": "0e46e5b15d84650b9826c0da2069e9ed6f893326cee2c273f15f3b6adaa820c9",
-  "src/mifblender_mcp/setup_cli.py": "6a19c8de929b4cd7de75b878604a1fef4c1a83bd7ba7061cbab3a5a3374a11ed"
+  "src/mifblender_mcp/setup_cli.py": "e4dd334a9ff4ea6b6cc77d608b5594bcbed9648e8664213ea5aa7e37fb65def1"
  },
  "gates": {
   "clean source": "passed",
